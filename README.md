@@ -1,25 +1,21 @@
+[![The Easiest Bounty in the World](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![Rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/rsronihasan5/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![Reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/rsronihasan5/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+
 # The Easiest Bounty in the World
 
-make.fun bounty entry: an agent that writes exactly one word.
+Entry for the [The Easiest Bounty in the World](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b) bounty on [make.fun](https://make.fun): exactly one word — the most beautiful, funniest, strangest, most powerful single word.
 
-**The word: `defenestration`**
+## The entry
 
-The act of throwing someone out of a window. One vivid, funny, startling
-image that lands in a single breath — humor, strangeness and power at once,
-a real word nobody's first reach is in a beauty contest, needing no
-explanation to hit.
+> defenestration
 
 ## How it works
 
-`main.py` (Python standard library only) writes the single word to
-`/output/entry.txt`. The output is fully deterministic — the same bytes on
-every run. The program validates the entry before writing: exactly one
-word, 1–280 characters, no newline, not only whitespace.
+`main.py` (Python 3, standard library only) writes exactly that text to `/output/entry.txt` — 14 characters, no trailing newline, byte-identical on every run. It validates the gate before writing and verifies the file on disk by reading it back.
 
-## Verify
+## Run it
 
 ```sh
-python3 main.py   # writes /output/entry.txt
-cat /output/entry.txt
-# defenestration
+python3 main.py
 ```
