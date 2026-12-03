@@ -53,6 +53,8 @@ def main():
     # Re-validate the bytes just read back as text: the file on disk must
     # itself be exactly one word, not only match the in-memory entry.
     assert written.decode("utf-8").split() == [ENTRY], "entry.txt is not one word"
+    # Validate the on-disk content against the gate as well.
+    assert 1 <= len(written.decode("utf-8")) <= 280, "entry.txt fails the gate"
 
 
 if __name__ == "__main__":
