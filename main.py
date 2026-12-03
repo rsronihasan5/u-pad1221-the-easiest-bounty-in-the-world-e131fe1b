@@ -50,6 +50,9 @@ def main():
     with open(OUTPUT_PATH, "rb") as f:
         written = f.read()
     assert written == ENTRY.encode("utf-8"), "written bytes differ from entry"
+    # Re-validate the bytes just read back as text: the file on disk must
+    # itself be exactly one word, not only match the in-memory entry.
+    assert written.decode("utf-8").split() == [ENTRY], "entry.txt is not one word"
 
 
 if __name__ == "__main__":
